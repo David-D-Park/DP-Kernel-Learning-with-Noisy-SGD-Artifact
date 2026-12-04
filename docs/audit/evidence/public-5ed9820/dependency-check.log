@@ -1,0 +1,8 @@
+started_utc=2026-12-04T22:02:07Z
+cwd=<fresh-clone-root>
+python=Python 3.12.16
+command=/tmp/<audit-tmp>/venv/bin/python -m pip check
+WARNING: <local package-cache path redacted>; pip disabled that cache.
+No broken requirements found.
+exit_status=0
+ended_utc=2026-12-04T22:02:07Z

@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp28/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "28",
+    "--algo_type",
+    "ObjPert",
+    "--loss_type",
+    "Huber",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "node": "anode17",
+  "gpu": "GPU-6ed172d3-2b37-5af4-af7a-9b5deb9942b7",
+  "cwd": "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp28/parallel/ObjPert-Huber",
+  "trainer_hash": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+  "started": 1795207040.2727845,
+  "log": "parallel/ObjPert-Huber/training.log",
+  "rc": 0,
+  "finished": 1795231381.9197023,
+  "files": {
+    "Experiment_28/Results/ObjPert_val_ERROR_Huber_with_RFF_under_cuda_0.npy": "a9e717c076ac9bfbece9a9a6e060828d1a193af4e4c4e1691adde1ddaf6efb99",
+    "Experiment_28/Results/ObjPert_test_ERROR_Huber_with_RFF_under_cuda_0.npy": "c2899045e43c64358a18eaaf58874b2f7968e7e6ae7d24b5f2ccc48b2af9413a",
+    "Experiment_28/Results/ObjPert_time_tracking_Huber_with_RFF_under_cuda_0.npy": "43ef431ecce3f259e2c42f336d7544e4564c7beae2ddc0312fa911fd8d36a2d1",
+    "Experiment_28/Results/ObjPert_val_ERROR_Huber_with_RP_under_cuda_0.npy": "0eea29adf7bbb1f3c2024c895e441d0345dff0264978ae7ed6a20b90f5d93f3d",
+    "Experiment_28/Results/ObjPert_test_ERROR_Huber_with_RP_under_cuda_0.npy": "8c373e480be86e53d5ee49cd5697d0b8b6caf91abf9ec7b9d38d75441898827d",
+    "Experiment_28/Results/ObjPert_time_tracking_Huber_with_RP_under_cuda_0.npy": "44ed2675da6c97ba9222a97c7672aebb94d5c986d1c1954c2d39c99af990fbec",
+    "Experiment_28/Results/ObjPert_val_ERROR_Huber_with_Nystrom_under_cuda_0.npy": "9e229ce4aa27edc6f6d96d6bf5257164f3b97cc44a13c7a42b2917d3f5d1db14",
+    "Experiment_28/Results/ObjPert_test_ERROR_Huber_with_Nystrom_under_cuda_0.npy": "c6c7ca5b58644ebca3b17ac7d74ec9901cf49a69fdbcc6aa525e5afc1415ac63",
+    "Experiment_28/Results/ObjPert_time_tracking_Huber_with_Nystrom_under_cuda_0.npy": "8fcac95fe96ed5b671ca1b08162146ee844ce48297723e0ffe2e7fc467fbf05a"
+  }
+}

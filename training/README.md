@@ -1,0 +1,26 @@
+# From an archived fit to a training run
+
+**Recorded fit, not a single interchangeable trainer.** For real data, the source actually run is under `../real/inputs/<work>/DP_kernel_learning_pytorch.py`; the two Nyström-only recovery copies are in the corresponding `ridge_nystrom_recovery_20261121/` folders. [frozen/](frozen/) contains the common trainer **before** the recorded work-copy changes, plus parameter and privacy-noise generators. [original_drivers/](original_drivers/) documents how these were derived and dispatched. Those original cluster-oriented drivers are provenance, not portable launch commands; some refer to old paths or retired workers. Do not start their queues. The default paper table procedure is [runwise_rnm.py](original_drivers/runwise_rnm.py), **not** the averaged-score routine in `paper_rnm_20261121.py` or `support/parameter_analyze.py`.
+
+Real papers' datasets here are Pumadyn FH/FM/NM (24/25/27), Gas (28), SUSY (30) and Bank (34). Holdout order is train/validation/test; sizes are 2000/2000/2000, except Bank 960/206/206. Real regression predictions are clipped after prediction; real classifiers take argmax of the **raw** class scores. All real SGD fits have b=1 (one uniform independent index per gradient update); for b>1 the new general trainer draws a fresh fixed-size subset without replacement within each update. Do not attribute this later general-code change to the archived synthetic fits.
+
+**Grid files override prose.** The exact arrays are under each `Experiment_N/parameter_generation/`: parameters, noise, sensitivity and a human-readable INI. For real SGD: E = .1,.3,1,3,10,20; η = .0003,.001,.003,.01,.03. G = .01,.02,.05 on Pumadyn; .05,.15,.5 on Gas; .15,.5,1.5 on SUSY; .02,.05,.5 on Bank. Ridge uses 65 log-spaced values in [.01,10]. The saved projection dimensions, bandwidths, Nyström thresholds and method-specific axes are authoritative. Synthetic runs use **their own** grids and frozen source; do not pair historical 33-point arrays with a 65-point grid. The training command lists are in `../synthetic/expN/manifest.json` or `../real/evidence/<work>/state.json`. Manifests are original bytes, not edited to make their historical absolute paths appear portable.
+
+## Restore a fit to scratch
+
+```sh
+# From submission/. Print exact arguments, with a local interpreter:
+python training/stage_fit.py exp27 Noisy_SGD-MSE
+python training/stage_fit.py synthetic_exp20 parameters
+python training/stage_fit.py classification_exp28 Closed_Form-MSE --recovery
+
+# Prepare a NEW, empty workspace from your mounted original feature/data store:
+python training/stage_fit.py exp27 Noisy_SGD-MSE --store /path/to/original/store --dest /scratch/replay27
+# Then cd to the printed directory, activate the training environment and run the printed command.
+```
+
+`--store` must expose `Experiment_N/feature_maps/{RFF,RP,Nystrom}.zarr` plus the matching three metadata NPYs and threshold NPY. For real fits it must also expose the prepared `<dataset>/` directory. Real response data and full Zarr feature stores are **external training inputs**, not needed for the offline replay. The staging helper verifies feature metadata and the prepared real dataset SHA, copies stores to scratch and installs the correct trainer. Provide enough disk for a full copy. Metadata hashes are not checksums of every Zarr chunk. On the original cluster the store root is `<ORIGINAL_WORKSPACE_ROOT>`. Use conda `test` on an authorized compute node. No GPU job is started by staging. A fresh fit can differ with feature-store generation, hardware, library or RNG changes; compare both output hashes before claiming byte identity.
+
+**Synthetic generation.** The exact generator, feature construction code, accountant, parameter generator and fit code for each of 20/40/41 are in its `source/`. The original synthetic data and theoretical bounds are in `Experiment_N/generated_data/`. In a new scratch directory copy the experiment setting NPZ/INI; set `generated_data_num = 0` in the scratch INI, then run `python synthetic_data_generation.py --exp N --num 10` from the experiment's matching source. Prior clean checks matched exp40/41 input data byte-for-byte; a fresh exp20 generator realization **did not** match. Use the packaged exp20 data for an exact upstream input. The feature generator invocation is `python feature_map_generation.py --exp_num N --feature_map_type "Random Fourier Features" --random_seed 153 --loading_data_type numpy --threshold_list 0.01,0.05,0.1,0.5`; repeat with `"Random Projections"` and `Nystrom`. Exact feature replay, especially private Nyström landmarks, requires the archived feature stores. Parameter-generation arguments are the first command in each manifest. The legacy analyzer plots/console tables are included in `analysis_archive/`; the portable, separately checked grouped curves are in `../synthetic/curves.json`.
+
+**Scaling training.** From `../scaling/source/`, run `python figure10_grid_study.py calibrate-wor --out /scratch/scaling/results` and `python figure10_grid_study.py sgd-wor --out /scratch/scaling/results --reps 30` on a GPU. This regenerates the two SGD curves; other curves reuse the saved baseline trials. All trials used by the reported scaling curve are included. The published six-size paper view is distinct from the exploratory two-triangle full-range plot.

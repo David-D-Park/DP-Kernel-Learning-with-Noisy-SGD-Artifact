@@ -1,0 +1,30 @@
+{
+  "rc": 0,
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "30",
+    "--algo_type",
+    "Noisy_SGD",
+    "--loss_type",
+    "Huber",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "log": "Noisy_SGD-Huber-20261121-030436.log",
+  "node": "anode12",
+  "gpu": "0",
+  "trainer_hash": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+  "files": {
+    "Experiment_30/Results/Noisy_SGD_val_ERROR_Huber_with_RFF_under_cuda_0.npy": "3f07771b44624e41c338fb6b361c8f38ecf51aedc86e7e66dad21dc9f00f5604",
+    "Experiment_30/Results/Noisy_SGD_test_ERROR_Huber_with_RFF_under_cuda_0.npy": "636f06590030085d67cfcb4df9e373034023102a8947389078930fa9273ed3df",
+    "Experiment_30/Results/Noisy_SGD_time_tracking_Huber_with_RFF_under_cuda_0.npy": "5d58f9dbb8a21ae4b73cd313ca19555aa8ec2060e8f96d8123457aa0f36b305f"
+  },
+  "kernel_wait": 0
+}

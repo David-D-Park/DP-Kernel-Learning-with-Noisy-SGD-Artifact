@@ -1,0 +1,319 @@
+{
+  "experiment": 40,
+  "additional_budget": 0,
+  "parameters": {
+    "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/parameter_generation/parameters.npz",
+    "sha256": "3e67383b39450c367b6e70eed0c4ea5ad82eec72021b76d82826e761a9ca7975"
+  },
+  "discovery_warnings": [],
+  "inputs": [
+    {
+      "run": [
+        "Baseline",
+        "Nystrom",
+        "test",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Baseline_test_ERROR_MSE_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "b2eb3e2ec86aa127595ed98be49dba009bb3c58907e8256e3bdee754ecb71fdc"
+    },
+    {
+      "run": [
+        "Baseline",
+        "Nystrom",
+        "val",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Baseline_val_ERROR_MSE_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "b7e122a78eb4047a78d50c0785a258c36451367dbd4363a46399383886d189d6"
+    },
+    {
+      "run": [
+        "Baseline",
+        "RFF",
+        "test",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Baseline_test_ERROR_MSE_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "ec4e005c9c86473d22bda70e3e8ef2b8cb9cdaeb276a900501e3fdd526f21e11"
+    },
+    {
+      "run": [
+        "Baseline",
+        "RFF",
+        "val",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Baseline_val_ERROR_MSE_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "c5d3e75c97918abf50db35b33d6b838baccf1961d4bea9f1b72c22179945982e"
+    },
+    {
+      "run": [
+        "Closed_Form",
+        "Nystrom",
+        "test",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Closed_Form_test_ERROR_MSE_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "dc483ae417ccdd5fe394fe10fe07ac1e5593e84d4650cb24380e2b29fb2f8fff"
+    },
+    {
+      "run": [
+        "Closed_Form",
+        "Nystrom",
+        "val",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Closed_Form_val_ERROR_MSE_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "d5b52fb3142ef64df3574fccda7fab0030c8b49c84453f7129f30b9709056063"
+    },
+    {
+      "run": [
+        "Closed_Form",
+        "RFF",
+        "test",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Closed_Form_test_ERROR_MSE_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "c320db64ff9feb88a5369379a09a97baaa99c39251fbc938edc5700d2b48dabb"
+    },
+    {
+      "run": [
+        "Closed_Form",
+        "RFF",
+        "val",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Closed_Form_val_ERROR_MSE_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "b648b6b681387ac40532654a04627d37426e80201ef7e9738e5ad8edd364fa6c"
+    },
+    {
+      "run": [
+        "Closed_Form",
+        "RP",
+        "test",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Closed_Form_test_ERROR_MSE_with_RP_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "0cdec6f1fed2a2b730ed08596e62145879ef019a70b4dfe23007c8d44c71aaa4"
+    },
+    {
+      "run": [
+        "Closed_Form",
+        "RP",
+        "val",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Closed_Form_val_ERROR_MSE_with_RP_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "7f444e12778a1c53093dd3f011aed3e6faf0953b939c4935209c79adc7e53d88"
+    },
+    {
+      "run": [
+        "Noisy_SGD",
+        "RFF",
+        "test",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Noisy_SGD_test_ERROR_Huber_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "3eedf803f770161663c1bbfe85d5689020cee3e2bc2ac20d07113e42d7851151"
+    },
+    {
+      "run": [
+        "Noisy_SGD",
+        "RFF",
+        "test",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Noisy_SGD_test_ERROR_LogCosh_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "f94cce01b1850a1876c132e0dfb15b6b5d137ac16ecbbc7d960d5d7d244b0517"
+    },
+    {
+      "run": [
+        "Noisy_SGD",
+        "RFF",
+        "test",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Noisy_SGD_test_ERROR_MSE_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "1a06e487e6873e3fbdd4fbd135e8e78c626e5d71a7c0227bb22cbf14a77e4a1c"
+    },
+    {
+      "run": [
+        "Noisy_SGD",
+        "RFF",
+        "val",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Noisy_SGD_val_ERROR_Huber_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "3aeaeb4f851a1ad2c4d111b0cf79000604dcedefd19a8a46d37d127d98b337e3"
+    },
+    {
+      "run": [
+        "Noisy_SGD",
+        "RFF",
+        "val",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Noisy_SGD_val_ERROR_LogCosh_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "fc179c00eac83ca368872dbb0a520f309c09cef87d89b7431e58982da4fdc7c6"
+    },
+    {
+      "run": [
+        "Noisy_SGD",
+        "RFF",
+        "val",
+        "MSE"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/Noisy_SGD_val_ERROR_MSE_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "66eaa0903494b75fe292212c4d60c06f3d46947443adbe1beea01d667abe836e"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "Nystrom",
+        "test",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_test_ERROR_Huber_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "91a730b3e62f3f998ce08a67a9338a0c08a90a24964371f185f00dfea6b4e565"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "Nystrom",
+        "test",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_test_ERROR_LogCosh_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "882b93a81942c6491fc4a28bd1b3c8cb4331b3a728d31a31e8cf42513e858b8a"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "Nystrom",
+        "val",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_val_ERROR_Huber_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "856f9e9cd062a6b393937e8ab948bd4af0410965102d7e73fcc552363ae4915d"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "Nystrom",
+        "val",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_val_ERROR_LogCosh_with_Nystrom_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "df643592e872cd43f1f16b59029cddb14bf95c4d54b6d54d3a0596d611560aa7"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RFF",
+        "test",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_test_ERROR_Huber_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "1281f07340ce72ebe413af93c773411d6da0ab4b77771920391ad59f32e00837"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RFF",
+        "test",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_test_ERROR_LogCosh_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "a50af3d8e81e3b9b1fe85c7cf770efd15443d520af4d83eeedf116104b61ec99"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RFF",
+        "val",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_val_ERROR_Huber_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "6acd8c717baef7832799f5490b143c8836e0c9426e2e2339a1b64ce9902743df"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RFF",
+        "val",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_val_ERROR_LogCosh_with_RFF_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "3a38f8707ab8197071706188cfb2cc78829c71ee8da666568cb53099291ebf5a"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RP",
+        "test",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_test_ERROR_Huber_with_RP_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "f6aaa3566f0285aef1fe9a87ac92a8e9138333fda39876e61cc144202592bbd7"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RP",
+        "test",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_test_ERROR_LogCosh_with_RP_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "4ccb00af353d8ff89047b468d767286fb5dc119fdb7ef6fcda09fb392ba05c1e"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RP",
+        "val",
+        "Huber"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_val_ERROR_Huber_with_RP_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "8ab2a6dd8aebe30b15e1a8d435a04017810e013bd6efe2793732e1b5a5d188b1"
+    },
+    {
+      "run": [
+        "ObjPert",
+        "RP",
+        "val",
+        "LogCosh"
+      ],
+      "path": "<ORIGINAL_WORKSPACE_ROOT>/revision_runs_20261105/synthetic_exp40/Experiment_40/Results/ObjPert_val_ERROR_LogCosh_with_RP_under_cuda_0.npy",
+      "device": "cuda_0",
+      "sha256": "22705331b228e1ed954dd560d137f38d0fb6d842fb880056bf49887c0ddc4de6"
+    }
+  ]
+}

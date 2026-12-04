@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "30",
+    "--algo_type",
+    "ObjPert",
+    "--loss_type",
+    "Smoothed_Hinge",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "node": "anode21",
+  "gpu": "2",
+  "cwd": "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/parallel/ObjPert-Smoothed_Hinge",
+  "trainer_hash": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+  "started": 1795207755.997521,
+  "log": "parallel/ObjPert-Smoothed_Hinge/training.log",
+  "rc": 0,
+  "finished": 1795217253.9594343,
+  "files": {
+    "Experiment_30/Results/ObjPert_val_ERROR_Smoothed_Hinge_with_RFF_under_cuda_0.npy": "7339f63cd3378d84afe5b2b1776f7b4f0bc94a238c67d576d8fa08c906fe0309",
+    "Experiment_30/Results/ObjPert_test_ERROR_Smoothed_Hinge_with_RFF_under_cuda_0.npy": "ead1fd4b823c3bd1162ec656f49fcc46d1d0afc374d310b8c53ef15e4fd92afc",
+    "Experiment_30/Results/ObjPert_time_tracking_Smoothed_Hinge_with_RFF_under_cuda_0.npy": "08c6d1c181aa12b26c890a733600a620bfae150e0f521ebb73c534b2fd4f2491",
+    "Experiment_30/Results/ObjPert_val_ERROR_Smoothed_Hinge_with_RP_under_cuda_0.npy": "2125fb096f7d8c35348876bf7000458f2bb6d61630ccdce7798e2862419d9002",
+    "Experiment_30/Results/ObjPert_test_ERROR_Smoothed_Hinge_with_RP_under_cuda_0.npy": "f0bdcf20cf55dacf9ac9d9e898e8e59512d599c69f27b4abe0060f0130b4a02f",
+    "Experiment_30/Results/ObjPert_time_tracking_Smoothed_Hinge_with_RP_under_cuda_0.npy": "ae8f7f874cb873ecc16116975a0826d662e63f815154c503b779cf2a5ad64bb5",
+    "Experiment_30/Results/ObjPert_val_ERROR_Smoothed_Hinge_with_Nystrom_under_cuda_0.npy": "7adf929e1c68e78987f46490f86d133926aa2ac3009256241d45e7255deb52ac",
+    "Experiment_30/Results/ObjPert_test_ERROR_Smoothed_Hinge_with_Nystrom_under_cuda_0.npy": "468411b73988743ba3a5da19fe4ef6ae5e7cb35055d8407eb93478b3534c8422",
+    "Experiment_30/Results/ObjPert_time_tracking_Smoothed_Hinge_with_Nystrom_under_cuda_0.npy": "c6c80aa07240e2823fcf03cd207e80fe580179de52dbbfc6ce15154dbef1a305"
+  }
+}

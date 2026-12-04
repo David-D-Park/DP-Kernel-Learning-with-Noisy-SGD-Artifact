@@ -1,0 +1,31 @@
+{
+  "original_hash": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+  "trainer_hash": "fcc89b08e6822235b8d57e5f1110567ae124cd0fbe3512eb8f986a24610d37b4",
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/ridge_nystrom_recovery_20261121/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "30",
+    "--algo_type",
+    "Closed_Form",
+    "--loss_type",
+    "MSE",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "host": "anode17",
+  "gpu": "1",
+  "started": 1795275878.7857866,
+  "equivalence_max_abs": 1.0269562977782698e-15,
+  "rc": 0,
+  "finished": 1795282472.1793597,
+  "files": {
+    "Experiment_30/Results/Closed_Form_val_ERROR_MSE_with_Nystrom_under_cuda_0.npy": "7bc17c8c65f16c4e4281f8718a503b4b539fe0e67c55768604159fea193bbf85",
+    "Experiment_30/Results/Closed_Form_test_ERROR_MSE_with_Nystrom_under_cuda_0.npy": "dcf747db3df6f7b835665fe41f1da538986df2ce122d300c330caa1c4c991c70"
+  }
+}

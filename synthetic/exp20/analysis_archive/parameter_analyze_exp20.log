@@ -1,0 +1,125 @@
+Processing Baseline (Nystrom) via cuda_0... Dataset: val, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Baseline (Nystrom) via cuda_0... Dataset: test, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Baseline (RFF) via cuda_0... Dataset: val, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Baseline (RFF) via cuda_0... Dataset: test, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (Nystrom) via cuda_0... Dataset: val, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (Nystrom) via cuda_0... Dataset: test, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RFF) via cuda_0... Dataset: val, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RFF) via cuda_0... Dataset: test, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RP) via cuda_0... Dataset: val, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RP) via cuda_0... Dataset: test, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: val, Loss: Huber
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: test, Loss: Huber
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: val, Loss: MSE
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: test, Loss: MSE
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: val, Loss: Huber
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: test, Loss: Huber
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: val, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: test, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: val, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: test, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Null error calculation:
+0.15949545539653995
+PLOTTED SERIES: Algorithm 1: [0.2968398  0.07325579 0.01738901 0.00700677 0.00575532]
+PLOTTED SERIES: Algorithm 2 (Huber): [0.2968398  0.07325579 0.01738901 0.00700677 0.00575532]
+PLOTTED SERIES: Algorithm 2 (LogCosh): [0.29683992 0.07337099 0.0173892  0.00700686 0.00575671]
+PLOTTED SERIES: OutPert (RFF): [5.2533064 3.9980836 1.1717746 0.8767565 0.3299117]
+PLOTTED SERIES: OutPert (Nyström): [4.1343045  1.8328934  0.759592   0.89779824 0.21389933]
+PLOTTED SERIES: Ridge (RFF)(MSE): [1.565789   0.75714386 0.34918252 0.170294   0.06816525]
+PLOTTED SERIES: Ridge (Nyström)(MSE): [0.6637667  0.67060095 0.21906185 0.06751699 0.0224763 ]
+PLOTTED SERIES: Ridge (RP)(MSE): [1.94361    1.5492541  0.85504305 0.40918618 0.14956209]
+PLOTTED SERIES: ObjPert (RFF)(Huber): [0.4757135  0.15787427 0.05596431 0.02070469 0.00961296]
+PLOTTED SERIES: ObjPert (RFF)(LogCosh): [0.52639544 0.17464808 0.05874721 0.021088   0.00966438]
+PLOTTED SERIES: ObjPert (Nyström)(Huber): [0.26154095 0.0945601  0.03052098 0.01232195 0.0066788 ]
+PLOTTED SERIES: ObjPert (Nyström)(LogCosh): [0.2960081  0.10213701 0.03180942 0.01246321 0.00671762]
+PLOTTED SERIES: ObjPert (RP)(Huber): [0.6322753  0.22100763 0.09484445 0.04882664 0.03214846]
+PLOTTED SERIES: ObjPert (RP)(LogCosh): [0.6903552  0.24681321 0.10065557 0.04999446 0.03256716]
+<ORIGINAL_WORKSPACE_ROOT>/parameter_analyze.py:1282: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=3)
+
+====================================================================================================
+MSE OVER 10000 PRIVATE SELECTIONS (MEDIAN [2.5%, 97.5%])
+====================================================================================================
+Epsilon
+---------
+1.00e-01
+3.16e-01
+1.00e+00
+3.16e+00
+1.00e+01
+====================================================================================================
+
+====================================================================================================
+MSE OVER 10000 PRIVATE SELECTIONS (MEAN +/- NORMAL 95% CI HALF-WIDTH)
+Half-width = 1.96 * sample_std / sqrt(10000)
+====================================================================================================
+Epsilon
+---------
+1.00e-01
+3.16e-01
+1.00e+00
+3.16e+00
+1.00e+01
+====================================================================================================

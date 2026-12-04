@@ -1,0 +1,35 @@
+{
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "30",
+    "--algo_type",
+    "Baseline",
+    "--loss_type",
+    "MSE",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "node": "anode12",
+  "gpu": "0",
+  "cwd": "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/parallel/Baseline-MSE",
+  "trainer_hash": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+  "started": 1795216164.7280612,
+  "log": "parallel/Baseline-MSE/training.log",
+  "rc": 0,
+  "finished": 1795223232.6526272,
+  "files": {
+    "Experiment_30/Results/Baseline_val_ERROR_MSE_with_RFF_under_cuda_0.npy": "90920edd328c3b41be1e1b1988e4a05a1222fe47b70551ba0ce21582102fecbe",
+    "Experiment_30/Results/Baseline_test_ERROR_MSE_with_RFF_under_cuda_0.npy": "f8114282668a8ca11659977569dcc247892903ffae9d6ef5db954682b3ac72ad",
+    "Experiment_30/Results/Baseline_time_tracking_MSE_with_RFF_under_cuda_0.npy": "aa3157ab7b9e1c1fc29ab81d86754d98f4599c2ef0c3c4826695f20bf7535497",
+    "Experiment_30/Results/Baseline_val_ERROR_MSE_with_Nystrom_under_cuda_0.npy": "33983214cfff442aed3c202d1e78ae85bd38f92019471a7af38b80ffa2817b0b",
+    "Experiment_30/Results/Baseline_test_ERROR_MSE_with_Nystrom_under_cuda_0.npy": "77b85e527e8d35cc7c188472df5905dcf0e1299562c43d3bc35712186c47d179",
+    "Experiment_30/Results/Baseline_time_tracking_MSE_with_Nystrom_under_cuda_0.npy": "5fa4a62ea40209f7301f52e4be7bf26b690db1c0a01496a660d65a8184acd672"
+  }
+}

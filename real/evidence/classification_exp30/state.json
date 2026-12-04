@@ -1,0 +1,98 @@
+{
+  "completed": {
+    "parameters": {
+      "rc": 0,
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/source/parameter_generation.py",
+        "--exp",
+        "30",
+        "--Wang_accountant",
+        "1",
+        "--batch_size_list",
+        "1",
+        "--epoch_list",
+        "0.1,0.3,1,3,10,20",
+        "--stepsize_list",
+        "0.0003,0.001,0.003,0.01,0.03",
+        "--gradient_clip_list",
+        "0.15,0.5,1.5",
+        "--ridge_lambda_start",
+        ".01",
+        "--ridge_lambda_end",
+        "10",
+        "--ridge_lambda_length",
+        "65"
+      ],
+      "log": "parameters-20261121-001953.log",
+      "files": {
+        "Experiment_30/parameter_generation/parameters.npz": "0d3d3235f6c4a802c282b8a8f2f33a70565e02f259e25a089346e82ced4f42f8",
+        "Experiment_30/parameter_generation/noise_level.npz": "a38fc311ef237e94f5a4ddaf79e812fba4ce150da89af956c03e0b0420bc9440",
+        "Experiment_30/parameter_generation/sensitivity.npz": "197933b237c28423123aabf9d4a80826ede06fd2c3818eab2f576eb46280cefd"
+      }
+    },
+    "Noisy_SGD-MSE": {
+      "rc": 0,
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "30",
+        "--algo_type",
+        "Noisy_SGD",
+        "--loss_type",
+        "MSE",
+        "--learning_random_seed",
+        "42",
+        "--gpu_usage",
+        "1",
+        "--gpu_device",
+        "0"
+      ],
+      "log": "Noisy_SGD-MSE-20261121-002007.log",
+      "files": {
+        "Experiment_30/Results/Noisy_SGD_val_ERROR_MSE_with_RFF_under_cuda_0.npy": "db10bc53d53bf65e4b1b9e923f55611a44cc359b7aefdef608aa537ce7145a0b",
+        "Experiment_30/Results/Noisy_SGD_test_ERROR_MSE_with_RFF_under_cuda_0.npy": "a4ae4dcad8e2b8876d4572a86c7a13c2e354c3b00fb129e2bde1f2e3e98774c5"
+      }
+    }
+  },
+  "inputs": {
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/Experiment_30/experiment_settings.ini": "10363632da7f17e5a9e45176edb9abd8acea00dd2884685ff580c72189b5b2dc",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/SUSY/data_to_use.npy": "7b4df6289b8a93ce38e6854c4b0c92434764ce3130080240caaf3ffda42ee36f",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/DP_kernel_learning_pytorch.py": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/paper_followup.py": "b0a41cdfd0bad47e144ed9a256e606607f1e79fe6f55b7e6fca68757d9b1915f",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/paper_queue.py": "14084e11d01bc5ead5e7794bbfbfd103eb1dbf9f81b6a8a1e66c6ddc17578bf4",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/source/DP_kernel_learning_pytorch.py": "49a78f1b8b790c5f4f1ebe874a70ac40f94c71fc08a6dc705dcd52def4df69e0",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/source/parameter_generation.py": "f84d4937ad13ca6dd7956157007fc6eec1df1f23f0e83f65a72e5e23677caa75",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/source/privacy_noise.py": "25d712b50054aa783bfee15539c0ea95a361285713f8c06531c6ab72b8a1a90f",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/Experiment_30/feature_maps/Nystrom_meta.npy": "1d33513675251a96169f8c1e4443e2ea69a82f2e8bf2c71af4764fbfa88d8b49",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/Experiment_30/feature_maps/RFF_meta.npy": "e0521ad0f94dcdffb3ae372ce69b7341184506a7071391b6317b14df7ee7afd6",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/Experiment_30/feature_maps/RP_meta.npy": "e0521ad0f94dcdffb3ae372ce69b7341184506a7071391b6317b14df7ee7afd6",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/Experiment_30/feature_maps/hyperparam_nystrom_kmeanthresholds.npy": "428a4bd47179bf9f5993990a019528ba99a79d938b2f6c691a701f446cc49cae"
+  },
+  "node": "anode12",
+  "gpu": "0",
+  "pid": 2172970,
+  "status": "running",
+  "current": "Noisy_SGD-Huber",
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp30/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "30",
+    "--algo_type",
+    "Noisy_SGD",
+    "--loss_type",
+    "Huber",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "log": "Noisy_SGD-Huber-20261121-030436.log"
+}

@@ -1,0 +1,4 @@
+{
+  "node": "anode12",
+  "error": "Traceback (most recent call last):\n  File \"<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/parallel_tail.py\", line 313, in worker\n    try: execute(w,j,plan)\n         ^^^^^^^^^^^^^^^^^\n  File \"<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/parallel_tail.py\", line 269, in execute\n    assert rc==0, f'{j} rc={rc}'\n           ^^^^^\nAssertionError: Closed_Form-MSE rc=1\n"
+}

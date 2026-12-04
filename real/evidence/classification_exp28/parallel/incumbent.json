@@ -1,0 +1,30 @@
+{
+  "rc": 0,
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/classification_exp28/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "28",
+    "--algo_type",
+    "Noisy_SGD",
+    "--loss_type",
+    "Smoothed_Hinge",
+    "--learning_random_seed",
+    "42",
+    "--gpu_usage",
+    "1",
+    "--gpu_device",
+    "0"
+  ],
+  "log": "Noisy_SGD-Smoothed_Hinge-20261121-052444.log",
+  "node": "anode22",
+  "gpu": "0",
+  "trainer_hash": "b2b4cb5dc0c23ac17ef0ba36c61a582438023eabbfb576d2a63cd741b85606de",
+  "files": {
+    "Experiment_28/Results/Noisy_SGD_val_ERROR_Smoothed_Hinge_with_RFF_under_cuda_0.npy": "a6fa338eadf35422052cb0754f71d33fdb90d37dea57c721786f22761bb900f0",
+    "Experiment_28/Results/Noisy_SGD_test_ERROR_Smoothed_Hinge_with_RFF_under_cuda_0.npy": "0adabe53f352c3d41567659e08e7592d4529ad25717740b5b356638f953318f1",
+    "Experiment_28/Results/Noisy_SGD_time_tracking_Smoothed_Hinge_with_RFF_under_cuda_0.npy": "efea0b4dd77bc34d07dfb9f319988057e444a765f628a35c7a804d97ff5fea36"
+  },
+  "kernel_wait": 0
+}

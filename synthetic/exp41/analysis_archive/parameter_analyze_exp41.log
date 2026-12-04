@@ -1,0 +1,126 @@
+Processing Baseline (Nystrom) via cuda_0... Dataset: val, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Baseline (Nystrom) via cuda_0... Dataset: test, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Baseline (RFF) via cuda_0... Dataset: val, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Baseline (RFF) via cuda_0... Dataset: test, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (Nystrom) via cuda_0... Dataset: val, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (Nystrom) via cuda_0... Dataset: test, Loss: MSE
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RFF) via cuda_0... Dataset: val, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RFF) via cuda_0... Dataset: test, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RP) via cuda_0... Dataset: val, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Closed_Form (RP) via cuda_0... Dataset: test, Loss: MSE
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: val, Loss: Huber
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: test, Loss: Huber
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: val, Loss: MSE
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing Noisy_SGD (RFF) via cuda_0... Dataset: test, Loss: MSE
+Skipping batch_size: dim 1
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: val, Loss: Huber
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: test, Loss: Huber
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (Nystrom) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: val, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: test, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RFF) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: val, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: test, Loss: Huber
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: val, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Processing ObjPert (RP) via cuda_0... Dataset: test, Loss: LogCosh
+Skipping k_th: dim 1
+Skipping kernel_bandwidth: dim 1
+Null error calculation:
+0.020830466132924018
+PLOTTED SERIES: Algorithm 1: [0.12980302 0.02248752 0.00995791 0.00604886 0.00484102]
+VISUAL OVERLAP: Algorithm 2 (Huber) and Algorithm 1 have numerically identical best-error curves. Distinct line styles/open markers are used so both components remain identifiable.
+PLOTTED SERIES: Algorithm 2 (Huber): [0.12980302 0.02248752 0.00995791 0.00604886 0.00484102]
+PLOTTED SERIES: Algorithm 2 (LogCosh): [0.12993152 0.02248893 0.00995801 0.0060505  0.00484106]
+PLOTTED SERIES: OutPert (RFF): [1.9998944  1.4261758  0.45952234 0.42571458 0.12397407]
+PLOTTED SERIES: OutPert (Nyström): [1.3687799  0.60088265 0.3638805  0.19914934 0.0396632 ]
+PLOTTED SERIES: Ridge (RFF)(MSE): [0.6322212  0.51025426 0.15539844 0.07116881 0.03382868]
+PLOTTED SERIES: Ridge (Nyström)(MSE): [0.08086996 0.14391147 0.07252793 0.02741016 0.01225393]
+PLOTTED SERIES: Ridge (RP)(MSE): [0.8168982  0.700853   0.3021843  0.15591252 0.06643513]
+PLOTTED SERIES: ObjPert (RFF)(Huber): [0.2729382  0.1087992  0.03961498 0.01571277 0.00818464]
+PLOTTED SERIES: ObjPert (RFF)(LogCosh): [0.3081486  0.11564837 0.04068643 0.01587842 0.00821619]
+PLOTTED SERIES: ObjPert (Nyström)(Huber): [0.06771535 0.04461928 0.02066934 0.00945668 0.00503327]
+PLOTTED SERIES: ObjPert (Nyström)(LogCosh): [0.0700164  0.04488271 0.02086398 0.00952594 0.00504764]
+PLOTTED SERIES: ObjPert (RP)(Huber): [0.30496714 0.11879911 0.05918229 0.03599969 0.02335071]
+PLOTTED SERIES: ObjPert (RP)(LogCosh): [0.3486474  0.127325   0.06111835 0.03660421 0.02354394]
+<ORIGINAL_WORKSPACE_ROOT>/parameter_analyze.py:1282: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=3)
+
+====================================================================================================
+MSE OVER 10000 PRIVATE SELECTIONS (MEDIAN [2.5%, 97.5%])
+====================================================================================================
+Epsilon
+---------
+1.00e-01
+3.16e-01
+1.00e+00
+3.16e+00
+1.00e+01
+====================================================================================================
+
+====================================================================================================
+MSE OVER 10000 PRIVATE SELECTIONS (MEAN +/- NORMAL 95% CI HALF-WIDTH)
+Half-width = 1.96 * sample_std / sqrt(10000)
+====================================================================================================
+Epsilon
+---------
+1.00e-01
+3.16e-01
+1.00e+00
+3.16e+00
+1.00e+01
+====================================================================================================

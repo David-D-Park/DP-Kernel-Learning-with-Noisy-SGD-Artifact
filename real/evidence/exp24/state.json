@@ -1,0 +1,257 @@
+{
+  "completed": {
+    "parameters": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/source/parameter_generation.py",
+        "--exp",
+        "24",
+        "--Wang_accountant",
+        "1",
+        "--batch_size_list",
+        "1",
+        "--epoch_list",
+        "0.1,0.3,1,3,10,20",
+        "--stepsize_list",
+        "0.0003,0.001,0.003,0.01,0.03",
+        "--gradient_clip_list",
+        "0.01,0.02,0.05",
+        "--ridge_lambda_start",
+        "0.01",
+        "--ridge_lambda_end",
+        "10",
+        "--ridge_lambda_length",
+        "65"
+      ],
+      "log": "parameters-20261121-000229.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/parameter_generation/parameters.npz": "5954888b14251b5e9a6d01bf5361b52947765f9cdec0045a5c2f994c9d3523eb",
+        "Experiment_24/parameter_generation/noise_level.npz": "9407929573455b8285752605a8f2bb6b22d76033d6c98e72e57642be66e06306",
+        "Experiment_24/parameter_generation/sensitivity.npz": "197933b237c28423123aabf9d4a80826ede06fd2c3818eab2f576eb46280cefd"
+      }
+    },
+    "Closed_Form-MSE": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "Closed_Form",
+        "--loss_type",
+        "MSE",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "Closed_Form-MSE-20261121-000254.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/Closed_Form_val_ERROR_MSE_with_RFF_under_cuda_0.npy": "48d17b5372d9e16eac24b3a9269a70fce8d46fae722f90153b105e4d0fa008a6",
+        "Experiment_24/Results/Closed_Form_test_ERROR_MSE_with_RFF_under_cuda_0.npy": "ec4f5aea709a05344def44f137dbcb7828e774ab78b9bc82bed8e9e0f0850922",
+        "Experiment_24/Results/Closed_Form_val_ERROR_MSE_with_RP_under_cuda_0.npy": "347d444debc621c91da8e07b26124062ac34c796bb3a82e2736a0f7110298a56",
+        "Experiment_24/Results/Closed_Form_test_ERROR_MSE_with_RP_under_cuda_0.npy": "106653c9d39daaf343ab55f6c9398b01ab8aad4de634e59b2ff662ced3efb16a"
+      }
+    },
+    "Noisy_SGD-MSE": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "Noisy_SGD",
+        "--loss_type",
+        "MSE",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "Noisy_SGD-MSE-20261121-001451.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/Noisy_SGD_val_ERROR_MSE_with_RFF_under_cuda_0.npy": "e8b8c6411621ae1199ecad2b163637c6f94b45aaaf544efde5f14b48e06d80c9",
+        "Experiment_24/Results/Noisy_SGD_test_ERROR_MSE_with_RFF_under_cuda_0.npy": "608316c33d19200744e13f65d5b70f9f3598f5ac6478da3946316f1ddfb99bfa"
+      }
+    },
+    "Noisy_SGD-Huber": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "Noisy_SGD",
+        "--loss_type",
+        "Huber",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "Noisy_SGD-Huber-20261121-012148.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/Noisy_SGD_val_ERROR_Huber_with_RFF_under_cuda_0.npy": "2b14efcbe9e1e5bdbc7abad6ff843e59494086503dc8dc8b60b0fe88048a237b",
+        "Experiment_24/Results/Noisy_SGD_test_ERROR_Huber_with_RFF_under_cuda_0.npy": "9f80dfaecacb16718c429297b1f8fee4c5ebce95b226ebec244f446f532027e1"
+      }
+    },
+    "Noisy_SGD-LogCosh": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "Noisy_SGD",
+        "--loss_type",
+        "LogCosh",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "Noisy_SGD-LogCosh-20261121-023809.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/Noisy_SGD_val_ERROR_LogCosh_with_RFF_under_cuda_0.npy": "f03ca29142c681746a7fd7fb94a4ae6b9eb0a114642448c688469293a56e45ad",
+        "Experiment_24/Results/Noisy_SGD_test_ERROR_LogCosh_with_RFF_under_cuda_0.npy": "d122df2720899bd356391021e57cf386d9217cbd0f5ece8c7e0b7e8fca244656"
+      }
+    },
+    "Baseline-MSE": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "Baseline",
+        "--loss_type",
+        "MSE",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "Baseline-MSE-20261121-035146.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/Baseline_val_ERROR_MSE_with_RFF_under_cuda_0.npy": "247ef1f4b841422c5aac6951485b81df7bbb224b9a70700aa2c510814af54aca",
+        "Experiment_24/Results/Baseline_test_ERROR_MSE_with_RFF_under_cuda_0.npy": "344d29c548ea938bb06fe9002f1c991739681994ed2a7415a0c28bf852b82341"
+      }
+    },
+    "ObjPert-Huber": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "ObjPert",
+        "--loss_type",
+        "Huber",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "ObjPert-Huber-20261121-035550.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/ObjPert_val_ERROR_Huber_with_RFF_under_cuda_0.npy": "043000a8e8a16b0150dfb9e3787cac647419977ad4e91b7eb672881e945bcf35",
+        "Experiment_24/Results/ObjPert_test_ERROR_Huber_with_RFF_under_cuda_0.npy": "ae7b58c5e54055bf94cc2f8dc3011a94450cba57fd7f2111d22daab45c26843c",
+        "Experiment_24/Results/ObjPert_val_ERROR_Huber_with_RP_under_cuda_0.npy": "18d322f884a7f30d41f29f8e01816fca83a5e12458e98eefa7742598f0abc057",
+        "Experiment_24/Results/ObjPert_test_ERROR_Huber_with_RP_under_cuda_0.npy": "dcf66f119630586c72a36a30b3e8d4e727b183edd4f79fdb49d7e54d9c97b0ec"
+      }
+    },
+    "ObjPert-LogCosh": {
+      "argv": [
+        "<ORIGINAL_CONDA_ENV>/bin/python",
+        "-u",
+        "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+        "--exp",
+        "24",
+        "--algo_type",
+        "ObjPert",
+        "--loss_type",
+        "LogCosh",
+        "--learning_random_seed",
+        "42",
+        "--gpu_device",
+        "0",
+        "--gpu_usage",
+        "1"
+      ],
+      "log": "ObjPert-LogCosh-20261121-041253.log",
+      "rc": 0,
+      "files": {
+        "Experiment_24/Results/ObjPert_val_ERROR_LogCosh_with_RFF_under_cuda_0.npy": "a26ff1fdc4ad4ed2746f5149be6137b49e762222347d252fb12201cdd7a7ea4f",
+        "Experiment_24/Results/ObjPert_test_ERROR_LogCosh_with_RFF_under_cuda_0.npy": "23b79049aea2f3c4b4a4debe2af043517220b0dc1478b9133a1d001e907228d5",
+        "Experiment_24/Results/ObjPert_val_ERROR_LogCosh_with_RP_under_cuda_0.npy": "49448d59b1e40e923b8207016cd7a8ce5df91768bb3f64f2e4f9a8e71b0d0837",
+        "Experiment_24/Results/ObjPert_test_ERROR_LogCosh_with_RP_under_cuda_0.npy": "50078b0a3f3762be2ac25441229d54c62f724dbd106932d990005397e31b398c"
+      }
+    }
+  },
+  "exp": 24,
+  "inputs": {
+    "settings": "d89e7db6433abab3e0cc242e60ecd473201c36e3916568014570be3e679347b4",
+    "data": "1a8936ec8de63da03fc07acc2efed2e115e6002e374156f87776ac3cdb150b0d",
+    "feature_metadata": {
+      "hyperparam_nystrom_kmeanthresholds.npy": "428a4bd47179bf9f5993990a019528ba99a79d938b2f6c691a701f446cc49cae",
+      "RFF_meta.npy": "e0521ad0f94dcdffb3ae372ce69b7341184506a7071391b6317b14df7ee7afd6",
+      "RP_meta.npy": "e0521ad0f94dcdffb3ae372ce69b7341184506a7071391b6317b14df7ee7afd6",
+      "Nystrom_meta.npy": "1d33513675251a96169f8c1e4443e2ea69a82f2e8bf2c71af4764fbfa88d8b49"
+    },
+    "frozen": {
+      "DP_kernel_learning_pytorch.py": "49a78f1b8b790c5f4f1ebe874a70ac40f94c71fc08a6dc705dcd52def4df69e0",
+      "parameter_generation.py": "f84d4937ad13ca6dd7956157007fc6eec1df1f23f0e83f65a72e5e23677caa75",
+      "privacy_noise.py": "25d712b50054aa783bfee15539c0ea95a361285713f8c06531c6ab72b8a1a90f"
+    },
+    "trainer": "d083c8ad987d3d5cdc12679c4411cc15d98b0afdafde6b19a02e003bf41cf3c1",
+    "queue": "14084e11d01bc5ead5e7794bbfbfd103eb1dbf9f81b6a8a1e66c6ddc17578bf4"
+  },
+  "node": "anode21",
+  "gpu": "2",
+  "pid": 1939785,
+  "current": null,
+  "status": "phase1-complete",
+  "argv": [
+    "<ORIGINAL_CONDA_ENV>/bin/python",
+    "-u",
+    "<ORIGINAL_WORKSPACE_ROOT>/paper_tables_20261120_v1/exp24/DP_kernel_learning_pytorch.py",
+    "--exp",
+    "24",
+    "--algo_type",
+    "ObjPert",
+    "--loss_type",
+    "LogCosh",
+    "--learning_random_seed",
+    "42",
+    "--gpu_device",
+    "0",
+    "--gpu_usage",
+    "1"
+  ]
+}

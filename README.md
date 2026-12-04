@@ -25,10 +25,11 @@
 The replay needs Python 3.12, Bash, and the pinned packages in `requirements-replay.txt`. It does not need raw datasets, a GPU, or network access after package installation. Run from the repository root; generated files go outside the checkout.
 
 ```bash
+git clone https://github.com/David-D-Park/DP-Kernel-Learning-with-Noisy-SGD-Artifact.git
+cd DP-Kernel-Learning-with-Noisy-SGD-Artifact
 python3.12 -m venv /tmp/dp-kernel-artifact-venv
 source /tmp/dp-kernel-artifact-venv/bin/activate
-python -m pip install -r requirements-replay.txt
-./reproduce.sh /tmp/dp-kernel-artifact-output
+python -m pip install --disable-pip-version-check -r requirements-replay.txt
 ```
 
 Expected final line: `PASS: reviewer replay and figure generation complete`. The output directory contains replayed ε=1/ε=10 CSVs and fresh-rendered grouped, runtime, and scaling plots. The script refuses to write inside this repository or into a nonempty output directory. For exact semantics and individual commands, see the appendix below.

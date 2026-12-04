@@ -1,6 +1,6 @@
 # Differentially private kernel learning with noisy stochastic gradient descent — artifact
 
-**Start here. This is the single end-to-end preparation and reproduction runbook and the draft PETS artifact appendix.** The numbered commands below cover experiment-folder creation, synthetic or real-data preparation, feature maps, parameter/noise grids, learning, table generation, and plots. The code map points to each implementation. This directory can be exported on its own. It contains fitted score arrays (not just figures), grids, private selections for the two real-data tables, synthetic data/score arrays, scaling trials, source and launch records. Offline replay does not read a sibling checkout or cluster mount. It needs no network, GPU, retraining, or fresh private selection.
+The numbered commands below cover experiment-folder creation, synthetic or real-data preparation, feature maps, parameter/noise grids, learning, table generation, and plots. The code map points to each implementation. This directory can be exported on its own. It contains fitted score arrays (not just figures), grids, private selections for the two real-data tables, synthetic data/score arrays, scaling trials, source and launch records. Offline replay does not read a sibling checkout or cluster mount. It needs no network, GPU, retraining, or fresh private selection.
 
 ## 1. Replay the submitted numbers and find the plots
 
@@ -204,16 +204,3 @@ The offline path replays results from packaged data and score arrays; it does no
 
 The staged pipeline separates experiment settings/folder creation, data generation or preprocessing, feature-map construction, parameter/noise generation, learning, and result analysis. Researchers can substitute datasets or map families by editing the recorded work configuration and using a fresh scratch directory per work ID. Keep historical snapshots, current fitted arrays, and new reruns in separate directories so grids and provenance are not mixed.
 
-### Author Checklist Before Selecting Badges
-
-- **Available:** confirm the project-code license is authorized by its rights holders, third-party terms are documented, every artifact component is publicly accessible from the submitted link, and any required anonymization is complete.
-- **Functional:** provide a clean environment installer (Conda script or Dockerfile), verify the documented quick test from a fresh install, and ensure each pipeline stage is exercisable on included or publicly obtainable data.
-- **Reproduced:** map each main quantitative claim to exact commands, input files, and expected results; have an independent clean run verify those claims and record deviations and full-run resource costs.
-
-#### License in Plain English
-
-A license is the legal permission notice that says whether others may copy, modify, redistribute, or commercially use covered code. This repository has a root MIT license; it applies only to project-authored code/documentation within its stated scope. It does not override third-party code or dataset terms. Confirm that the project-code rights holders authorize MIT distribution, and keep the external dataset citations and restrictions above. PETS requires a license for Available but permits restrictive licenses too. See [Choose a License](https://choosealicense.com/) and PETS's [artifact FAQ](https://petsymposium.org/artifacts.php).
-
-#### VM in Plain English
-
-A virtual machine (VM) is a packaged virtual computer with its own operating system and configured software. It is optional here, not a badge by itself. PETS says Docker suffices for most artifacts and VMs are more useful for multi-node systems. This project can use a pinned environment setup script or Dockerfile instead of a VM. The current package has pinned replay dependencies but not yet a portable full-training installer.

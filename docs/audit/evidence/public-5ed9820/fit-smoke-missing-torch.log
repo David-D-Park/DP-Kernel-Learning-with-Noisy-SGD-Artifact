@@ -1,0 +1,10 @@
+started_utc=2026-12-04T22:02:07Z
+cwd=/tmp/pets-artifact-audit.AjBOz5/repo
+python=Python 3.12.16
+command=bash -c cd\ \'/tmp/pets-artifact-audit.AjBOz5/repo\'\ \&\&\ \'/tmp/pets-artifact-audit.AjBOz5/venv/bin/python\'\ tests/smoke_fit.py
+Traceback (most recent call last):
+  File "/private/tmp/pets-artifact-audit.AjBOz5/repo/tests/smoke_fit.py", line 6, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+exit_status=1
+ended_utc=2026-12-04T22:02:07Z

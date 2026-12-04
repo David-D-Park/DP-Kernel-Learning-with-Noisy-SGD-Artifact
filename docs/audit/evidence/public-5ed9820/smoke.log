@@ -1,0 +1,19 @@
+started_utc=2026-12-04T22:02:05Z
+cwd=/tmp/pets-artifact-audit.AjBOz5/repo
+python=Python 3.12.16
+command=bash -c cd\ \'/tmp/pets-artifact-audit.AjBOz5/repo\'\ \&\&\ \'/tmp/pets-artifact-audit.AjBOz5/venv/bin/python\'\ reproduce.py\ smoke
+Traceback (most recent call last):
+  File "/private/tmp/pets-artifact-audit.AjBOz5/repo/reproduce.py", line 235, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/private/tmp/pets-artifact-audit.AjBOz5/repo/reproduce.py", line 211, in main
+    if a.action in ('verify','smoke'):print('Checksums:',integrity())
+                                                         ^^^^^^^^^^^
+  File "/private/tmp/pets-artifact-audit.AjBOz5/repo/reproduce.py", line 30, in integrity
+    check(digest(ROOT/name) == h, 'digest mismatch: ' + name)
+  File "/private/tmp/pets-artifact-audit.AjBOz5/repo/reproduce.py", line 24, in check
+    if not ok: raise ValueError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^
+ValueError: digest mismatch: ./README.md
+exit_status=1
+ended_utc=2026-12-04T22:02:05Z

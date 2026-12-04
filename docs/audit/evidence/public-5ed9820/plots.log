@@ -1,0 +1,22 @@
+started_utc=2026-12-04T22:02:07Z
+cwd=/tmp/pets-artifact-audit.AjBOz5/repo
+python=Python 3.12.16
+command=bash -c cd\ \'/tmp/pets-artifact-audit.AjBOz5/repo\'\ \&\&\ MPLBACKEND=Agg\ MPLCONFIGDIR=/tmp/pets-artifact-audit.AjBOz5/public-5ed-mpl\ \'/tmp/pets-artifact-audit.AjBOz5/venv/bin/python\'\ reproduce.py\ plots\ --out\ /tmp/pets-artifact-audit.AjBOz5/public-5ed-plots
+Matplotlib is building the font cache; this may take a moment.
+Synthetic validation-selected points: 210
+Scaling method/size means and intervals: 55
+Runtime batch sizes: 7
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/main_methods/comparison_validation_selected_exp_20_40_41.jpg
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/main_methods/comparison_validation_selected_exp_20_40_41.pdf
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/main_methods/comparison_validation_selected_exp_24_25_27.jpg
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/main_methods/comparison_validation_selected_exp_24_25_27.pdf
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/main_methods/comparison_validation_selected_exp_28_30_34.jpg
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/main_methods/comparison_validation_selected_exp_28_30_34.pdf
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/all_methods/comparison_validation_selected_exp_20_40_41.jpg
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/all_methods/comparison_validation_selected_exp_20_40_41.pdf
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/all_methods/comparison_validation_selected_exp_24_25_27.jpg
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/all_methods/comparison_validation_selected_exp_24_25_27.pdf
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/all_methods/comparison_validation_selected_exp_28_30_34.jpg
+/tmp/pets-artifact-audit.AjBOz5/public-5ed-plots/all_methods/comparison_validation_selected_exp_28_30_34.pdf
+exit_status=0
+ended_utc=2026-12-04T22:02:35Z

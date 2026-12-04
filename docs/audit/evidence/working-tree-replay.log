@@ -1,0 +1,19 @@
+run_date=2026-12-04 (exact command start/finish timestamps were not captured)
+cwd=<artifact-root>/DP-Kernel-Learning-with-Noisy-SGD-Artifact
+python=Python 3.12.16
+README restored to branch HEAD; matching checksum line restored.
+README SHA-256=d4d3cf36bbc13d51c0e53a55a8cc8ddc71f2587d72feb4edbc38efd364d4ea85
+command=PATH=<audit-venv>:/usr/bin:/bin MPLBACKEND=Agg MPLCONFIGDIR=<audit-tmp>/branch-fix-mpl ./reproduce.sh <audit-tmp>/branch-fix-replay
+Checksums: 880
+Run-matched test lookups: 16800000
+Synthetic validation-selected points: 210
+Scaling method/size means and intervals: 55
+Runtime batch sizes: 7
+PASS: offline artifact smoke (no refitting or fresh randomness)
+PASS: 32 fresh OpenDP calls on two distinct validation vectors; indices read on matching test runs.
+Run-matched test lookups: 16800000
+Synthetic validation-selected points: 210
+Scaling method/size means and intervals: 55
+Runtime batch sizes: 7
+PASS: reviewer replay and figure generation complete
+exit_status=0

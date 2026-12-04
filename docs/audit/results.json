@@ -1,0 +1,110 @@
+{
+  "audit_date": "2026-12-04",
+  "public_snapshot": {
+    "repository": "https://github.com/David-D-Park/DP-Kernel-Learning-with-Noisy-SGD-Artifact",
+    "branch": "main",
+    "commit": "5ed9820b2764b3daec4c7a91ff8400f436077a7ffc46e151c41cfa056a39d457",
+    "clean_clone": true
+  },
+  "working_tree": {
+    "branch": "codex/pets-artifact-readiness-audit",
+    "base_commit": "6dbcb88f4877678527905148518fe3615a81de546ee4e7b9d49e9e84e6f8869d",
+    "local_commit": "created on the audit branch after the recorded passing checks",
+    "remote_push": false,
+    "model_refit_performed": false,
+    "author_decisions": {
+      "figure10_repetitions_per_method_and_size": 30,
+      "figure10_paper_view_n": [256, 512, 1024, 2048, 4096, 8192],
+      "synthetic_grid_target": "manuscript-described grid, not current expanded grid"
+    },
+    "working_tree_readme_sha256": "d4d3cf36bbc13d51c0e53a55a8cc8ddc71f2587d72feb4edbc38efd364d4ea85"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.1",
+    "matplotlib": "3.10.8",
+    "opendp": "0.16.0",
+    "pip_check": "pass",
+    "host": "macOS 26.6.2; Apple M1 Max; arm64; 64 GB RAM"
+  },
+  "checks": [
+    {
+      "id": "public_reproduce_sh",
+      "status": "fail",
+      "command": "./reproduce.sh <output>",
+      "reason": "SHA256SUMS README.md digest mismatch in clean public snapshot",
+      "expected_readme_sha256": "d4d3cf36bbc13d51c0e53a55a8cc8ddc71f2587d72feb4edbc38efd364d4ea85",
+      "actual_readme_sha256": "ff495da0448d292f2aba9af8d6e95512dd7cb5345d7994381d5d337cdb68141f",
+      "evidence": "docs/audit/evidence/public-5ed9820/full-entrypoint.log"
+    },
+    {
+      "id": "public_reproduce_smoke",
+      "status": "fail",
+      "command": "python reproduce.py smoke",
+      "reason": "SHA256SUMS README.md digest mismatch in clean public snapshot",
+      "evidence": "docs/audit/evidence/public-5ed9820/smoke.log"
+    },
+    {
+      "id": "direct_saved_table_replay",
+      "status": "pass",
+      "command": "python reproduce.py tables --out <output>",
+      "result": "168 table cells; 16800000 run-matched test lookups",
+      "note": "Diagnostic direct invocation on the clean clone, bypassing the failed checksum entry point",
+      "evidence": "docs/audit/evidence/public-5ed9820/tables.log"
+    },
+    {
+      "id": "fresh_opendp_smoke",
+      "status": "pass",
+      "command": "python tests/smoke_opendp.py",
+      "result": "32 fresh OpenDP calls; matched-run test lookup checked",
+      "evidence": "docs/audit/evidence/public-5ed9820/opendp-smoke.log"
+    },
+    {
+      "id": "saved_plot_replay",
+      "status": "pass",
+      "command": "MPLBACKEND=Agg python reproduce.py plots --out <output>",
+      "result": "210 synthetic curve points; 55 scaling intervals; 7 runtime rows; 8 decoded raster figures",
+      "evidence": "docs/audit/evidence/public-5ed9820/plots.log"
+    },
+    {
+      "id": "working_tree_full_replay_after_checksum_fix",
+      "status": "pass",
+      "command": "./reproduce.sh <output>",
+      "result": "880 checksums; 16800000 saved table lookups; 210 synthetic points; 55 scaling intervals; 7 runtime rows; 32 fresh OpenDP calls; final replay success",
+      "evidence": "docs/audit/evidence/working-tree-replay.log"
+    },
+    {
+      "id": "working_tree_plot_visual_qa",
+      "status": "pass",
+      "result": "8 raster images decoded; Figure 10 and grouped synthetic panel inspected",
+      "note": "Visual review is limited to legibility and clipping, not scientific revalidation"
+    },
+    {
+      "id": "python_compileall",
+      "status": "pass",
+      "command": "python -m compileall -q .",
+      "result": "66 tracked Python sources compiled",
+      "evidence": "docs/audit/evidence/public-5ed9820/compileall.log"
+    },
+    {
+      "id": "replay_environment_pip_check",
+      "status": "pass",
+      "command": "python -m pip check",
+      "result": "No broken requirements found",
+      "evidence": "docs/audit/evidence/public-5ed9820/dependency-check.log",
+      "note": "Machine-local pip cache path redacted"
+    },
+    {
+      "id": "training_fit_smoke",
+      "status": "blocked",
+      "command": "python tests/smoke_fit.py",
+      "reason": "PyTorch is absent from the lightweight replay venv (ModuleNotFoundError)",
+      "evidence": "docs/audit/evidence/public-5ed9820/fit-smoke-missing-torch.log"
+    },
+    {
+      "id": "full_manuscript_grid_refit",
+      "status": "not_run",
+      "reason": "Author selected target grid; full fit may exceed the approval threshold and requires a separate run plan"
+    }
+  ]
+}

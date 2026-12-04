@@ -5,3 +5,5 @@
 - `python tests/smoke_fit.py`: runs raw classification argmax and bounded regression scoring through the actual frozen evaluator, checks fixed-size minibatches for b=1,4,16, and trains Alg. 1 and Alg. 2 on a tiny CPU example.
 
 The regression/classification checks exercise the experiment's own function bodies without importing its CLI (which starts a full experiment at import time). These tests do not rerun the full GPU grid or establish that an older manuscript used identical inputs.
+
+`smoke_fit.py` additionally requires a CPU-compatible PyTorch install from the recorded training environment; it is intentionally separate from `requirements-replay.txt` and the lightweight offline replay.

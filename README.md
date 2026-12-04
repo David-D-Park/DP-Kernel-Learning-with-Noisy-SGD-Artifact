@@ -121,9 +121,9 @@ Paper title: **Differentially private kernel learning with noisy stochastic grad
 Authors: David Park, Bonwoo Lee, and Cheolwoo Park
 
 Requested Badge(s):
-  - [ ] **Available**
-  - [ ] **Functional**
-  - [ ] **Reproduced**
+  - [.] **Available**
+  - [.] **Functional**
+  - [.] **Reproduced**
 
 ### Description
 

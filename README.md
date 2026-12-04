@@ -100,7 +100,7 @@ Replay and smoke-test commands require no credentials, cloud accounts, privilege
 
 - **Download/checkout:** approximately 381 MB of tracked artifact files (history may increase checkout size); allow at least 1 GB for replay outputs.
 - **CPU replay:** 36.5 seconds on the author's current macOS host with Python 3.12, excluding checkout and package installation; this includes checksum/numeric checks, the OpenDP smoke, both CSVs, and all plots. The CI job allows up to 20 minutes on Ubuntu, so allow up to 20 minutes on a different machine. Human time is approximately 5–10 minutes for setup and inspection, plus package installation.
-- **Tiny training smoke:** under a few minutes on CPU in the tested environment; no GPU is needed.
+- **Tiny training smoke:** it uses small CPU fixtures and needs no GPU, but its wall time was not measured in the lightweight replay environment because PyTorch is installed separately from `requirements-replay.txt`.
 - **Full refitting:** time and scratch use vary by work ID, GPU, dataset, method, and feature-store availability. The artifact does not contain complete full Zarr feature stores or a verified per-work-ID runtime/storage inventory, so no fabricated aggregate estimate is given. These refits are optional to the packaged replay and require a separate compute allocation.
 
 ## Environment

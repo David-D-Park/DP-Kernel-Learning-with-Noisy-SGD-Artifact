@@ -68,7 +68,7 @@ Paper title: **Differentially private kernel learning with noisy stochastic grad
 Requested Badge(s):
   - [x] **Available**
   - [x] **Functional**
-  - [x] **Reproduced**
+  - [] **Reproduced**
 
 These boxes indicate the badges requested by the authors, not badges already awarded. The artifact committee makes the award decision.
 

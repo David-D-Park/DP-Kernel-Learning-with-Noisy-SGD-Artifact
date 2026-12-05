@@ -135,6 +135,8 @@ The one-command test verifies the package checksums and numeric results, invokes
 
 Expected: `PASS: offline artifact smoke`, a successful OpenDP smoke, and final line `PASS: reviewer replay and figure generation complete`. The more specific tests are:
 
+Editorial changes to this README do not invalidate the smoke test: Git versions it, while `SHA256SUMS` checks the frozen artifact files and excludes `README.md`.
+
 ```bash
 python reproduce.py smoke
 python tests/smoke_opendp.py
